@@ -1,0 +1,28 @@
+# Checks a pull request the moment it is opened, edited or reopened.
+#
+# In a public repository GitHub blocks pull_request_target until an admin allows it for this file:
+# see https://github.com/Milliebanned/arrabon/tree/main/action#pull-requests
+#
+# This file must stay safe: never check out or run the pull request's code here, and never add other triggers or steps.
+name: Arrabon (pull requests)
+
+on:
+  pull_request_target:
+    types: [opened, edited, reopened]   # not synchronize: a new push does not change the deposit
+
+permissions:
+  contents: read                  # read .github/arrabon.json from the default branch
+  issues: write                   # create the bond labels; see the author's other items
+  pull-requests: write            # label, comment on, close and reopen the pull request
+
+concurrency:                      # the same group as arrabon.yml, so one pull request has one run at a time
+  group: arrabon-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  bond:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Milliebanned/arrabon/action@6a30bed153c71fded9303862563c32a409cc0561   # the same version as in arrabon.yml
+        with:
+          dry-run: 'false'        # set 'true' first to see what it would do in the log

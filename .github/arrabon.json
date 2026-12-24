@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "network": "testnet",
+  "contract": "CDFBEUYYQXUOTFPMZX2JE3K3W24DQV5KXUWJAPGDU3QWGGJCUBOA4I5F",
+  "repo": "milliebanned/arrabon-agent-test",
+  "maintainer": "GBPGAJ4R3S7672OQPYFGUXKKAOSSOFQJPI3XXANKJFNR5EEXUZBWAUAP",
+  "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "enforceFrom": "2026-12-24",
+  "graceHours": 24,
+  "helpUrl": "https://arrabon.milliebanned.xyz/app/"
+}
