@@ -7,5 +7,7 @@
   "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
   "enforceFrom": "2026-12-24",
   "graceHours": 24,
-  "helpUrl": "https://arrabon.milliebanned.xyz/app/"
+  "helpUrl": "https://arrabon.milliebanned.xyz/app/",
+  "trustedAssociations": [],
+  "trustMergedElsewhere": false
 }
